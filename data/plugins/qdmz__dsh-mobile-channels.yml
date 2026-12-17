@@ -1,0 +1,6 @@
+url: https://github.com/qdmz/dsh-mobile-channels
+name: qdmz/dsh-mobile-channels
+category: notify
+description:
+  en: 'Message-channel gateway that connects WeChat ClawBot (iLink), WeCom smart bots, Feishu/Lark, DingTalk (Stream mode) and Telegram (Bot API, optional HTTP/SOCKS5 proxy) to DeepSeek Harness sessions over outbound connections, sends replies including images and files back to the chat, and handles tool-call approvals in chat (Telegram buttons, DingTalk cards, 10-minute timeout to reject); QQ is handled by Tencent''s official @tencent-connect/dsh-qqbot, which this plugin detects and lets the app configure. Channels, pairing, allowlists and pending approvals are managed from the DSH mobile apps (github.com/qdmz/dsh-android-app, github.com/qdmz/dsh-harmony-app).'
+  zh: '消息通道网关：通过出站连接把微信 ClawBot（iLink）、企业微信智能机器人、飞书、钉钉（Stream 模式）和 Telegram（Bot API，可选 HTTP/SOCKS5 代理）接入 DeepSeek Harness 会话，回复（含图片、文件）回推到聊天中，并支持在聊天内审批工具调用（Telegram 按钮、钉钉卡片，10 分钟未答复即拒绝）；QQ 由腾讯官方插件 @tencent-connect/dsh-qqbot 负责，本插件负责检测并让 App 配置它。通道、配对、白名单和待审批事项在 DSH 移动端 App 中管理（github.com/qdmz/dsh-android-app、github.com/qdmz/dsh-harmony-app）。'
